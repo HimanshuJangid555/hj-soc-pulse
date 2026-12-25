@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.DS_Store
+practice_soc.db
+.venv/
+venv/
+dist/
+build/
+*.app/
+HJ SOC Pulse.command
+HJ SOC Pulse.bat

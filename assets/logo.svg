@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="220" viewBox="0 0 760 220" role="img" aria-label="HJ SOC Pulse Logo by Himanshu Sharma">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1220"/>
+      <stop offset="100%" stop-color="#111a2e"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00d2ff"/>
+      <stop offset="100%" stop-color="#3a7bd5"/>
+    </linearGradient>
+  </defs>
+  <rect width="760" height="220" rx="16" fill="url(#bgGrad)" stroke="#1e293b" stroke-width="2"/>
+  <!-- Shield + HJ Badge -->
+  <g transform="translate(42, 34)">
+    <rect x="0" y="0" width="128" height="128" rx="20" fill="#0f172a" stroke="url(#accentGrad)" stroke-width="3"/>
+    <path d="M22 40 V88 M22 64 H54 M54 40 V88" stroke="#38bdf8" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <path d="M76 40 H102 V76 C102 88 92 94 82 94 C73 94 67 88 67 80" stroke="#e2e8f0" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <!-- Pulse line -->
+    <polyline points="12,108 38,108 48,96 58,118 68,102 78,108 116,108" fill="none" stroke="#22d3ee" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <!-- Title & Author -->
+  <text x="196" y="78" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="38" font-weight="800" fill="#f8fafc" letter-spacing="1">HJ SOC PULSE</text>
+  <text x="198" y="108" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="600" fill="#38bdf8" letter-spacing="2.5">EPHEMERAL ENDPOINT &amp; SOCKET CHAIN TUI</text>
+  <line x1="198" y1="126" x2="710" y2="126" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="198" y="156" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="700" fill="#cbd5e1" letter-spacing="4">HIMANSHU SHARMA</text>
+  <text x="198" y="182" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#64748b">HJ NEXUS SOC &amp; PENTEST STUDIO  •  ZERO TELEMETRY  •  MACOS / LINUX / WINDOWS</text>
+</svg>
